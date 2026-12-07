@@ -14,7 +14,7 @@ This repository is a write-up. The code is private, and every screenshot here us
 ## What it does
 
 - **Needs you.** Questions from agents and calendar invitations wait in one list until I answer them.
-- **A card per agent.** Each card shows what the agent is doing, its next steps, what it is blocked on and the files it changed. I start an agent from its card.
+- **A card per agent.** Each card shows what the agent is doing, its next steps and what it is blocked on. I start an agent from its card.
 - **Tasks and calendar.** Today's tasks and the week's calendar sit next to the agents, so planning and delegating happen in one place.
 
 ![Team: one card per agent](assets/board-team.png)
